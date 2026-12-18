@@ -1,0 +1,5 @@
+ARMA specification,250_Raw,250_Holm,500_Raw,500_Holm
+BIC-selected,1,0,1,1
+AIC-selected,1,0,1,1
+"Fixed (0,0)",1,0,1,1
+"Fixed (1,1)",2,1,1,1

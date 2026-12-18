@@ -1,0 +1,9 @@
+private/
+**/.ipynb_checkpoints/
+__pycache__/
+.env
+*.pgpass
+*.gz
+*.parquet
+*.pdf
+*.tex

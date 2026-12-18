@@ -1,0 +1,5 @@
+Sessions per side,Coefficient,25th pct.,Median,75th pct.,Negative
+250,Intercept delta,-0.062,0.036,0.149,5/14
+500,Intercept delta,-0.004,0.068,0.138,3/8
+250,Market beta theta,-0.274,-0.097,-0.001,10/14
+500,Market beta theta,-0.206,-0.136,-0.038,6/8

@@ -1,0 +1,5 @@
+Horizon,Innovations,Usable,a,b,a+b,LB(10),ARCH(10)
+250,Gaussian,7/14,.115,.564,.788,1,0
+250,Student-t,9/14,.141,.606,.815,1,0
+500,Gaussian,7/8,.092,.550,.667,1,0
+500,Student-t,7/8,.077,.456,.720,1,0

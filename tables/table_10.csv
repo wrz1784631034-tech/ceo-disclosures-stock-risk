@@ -1,0 +1,5 @@
+Horizon,Innovations,Usable,Q_{25},Median,Q_{75},Raw,Holm
+250,Gaussian,7,.781,.839,.909,4,1
+250,Student-t,9,.871,.990,1.024,3,1
+500,Gaussian,7,.829,.952,1.129,4,4
+500,Student-t,7,.919,1.084,1.193,2,1
