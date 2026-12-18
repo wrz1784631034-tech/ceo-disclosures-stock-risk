@@ -1,4 +1,4 @@
-"""Independent implementation of equations 5-7. Run from repository root."""
+"""Reconstruction of equations 5-7 with a new seed (20261218). Run from repository root."""
 from pathlib import Path
 import sys
 import numpy as np

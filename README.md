@@ -1,6 +1,22 @@
 # CEO Relationship Disclosures, Stock Returns, and Risk
 
-Intermediate Econometrics | 2005–2026 | Replication materials, revision 47
+Intermediate Econometrics | Manuscript and companion materials v49
+
+**Search period** January 2005 through November 2026. The 14 eligible disclosures at 13 firms with US-listed securities run from March 7, 2005 through September 9, 2024. LYG represents the US-traded Lloyds ADR.
+
+Download [RP_replication_v49.zip](RP_replication_v49.zip) for the same files as this revision. Notebook suffixes such as v29 and v30 identify analysis stages. They are kept stable for cross-references.
+
+## Scope of verification
+
+This is a partial replication package. The 13 CSVs contain reported table values. Arithmetic checks cannot independently establish that the estimates follow from the original observations. Vendor records and the original execution state are absent. The reconstructed event study uses seed 20261218. The historical placebo probabilities are retained as reported.
+
+## Specification checks
+
+After installing the requirements, run `python check_methods.py` from this directory. It uses simulated observations only. It checks the split statistic against direct OLS, recalculates bootstrap probabilities, compares the variance recursion against a scalar implementation, and checks zero-lag covariance against HC1.
+
+* Equation (3) uses supW, twice the maximum F statistic for two restrictions. The maximizing split and bootstrap tail count are invariant to the positive factor.
+* Equation (4) uses v = mean(e²), pre-event target v exp(u), post-event target v exp(u+d), and standard deviation ratio exp(d/2). The notebook calls the lagged variance coefficient g. Each fit starts from (a,g) = (0.06,0.90) and (0.15,0.55).
+* Table 8 uses HC1 at lag zero and Newey–West HAC at lags five and ten. The numerical entries are unchanged from the earlier release.
 
 ## Check the reported results
 
