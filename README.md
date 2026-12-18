@@ -1,10 +1,10 @@
-# CEO Relationship Disclosures, Stock Returns, and Risk
+# Stock Returns and Risk Around Public Reports of CEOs’ Romantic Relationships
 
-Intermediate Econometrics | Manuscript and companion materials v49
+Intermediate Econometrics | Manuscript and companion materials v50
 
 **Search period** January 2005 through November 2026. The 14 eligible disclosures at 13 firms with US-listed securities run from March 7, 2005 through September 9, 2024. LYG represents the US-traded Lloyds ADR.
 
-Download [RP_replication_v49.zip](RP_replication_v49.zip) for the same files as this revision. Notebook suffixes such as v29 and v30 identify analysis stages. They are kept stable for cross-references.
+Download [RP_replication_v50.zip](RP_replication_v50.zip) for the same files as this revision. Notebook suffixes such as v29 and v30 identify analysis stages. They are kept stable for cross-references.
 
 ## Scope of verification
 
